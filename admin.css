@@ -7,7 +7,7 @@
 body {
     background-color: #FAF6F9;
     color: #572D49;
-    font-family: system-ui, sans-serif;
+    font-family: Arial, sans-serif;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
@@ -53,8 +53,8 @@ nav {
 
 .card {
     background-color: #FFFFFF;
-    border: 1px solid #E8DCE5;
-    border-radius: 12px;
+    border: 2px solid #E8DCE5;
+    border-radius: 18px;
     width: 100%;
     max-width: 440px;
     padding: 32px;
